@@ -1,0 +1,322 @@
+.cateringPage {
+  width: 100%;
+  background: #fffdf8;
+  color: #222;
+}
+
+.cateringHero {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  padding: 80px 8%;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)),
+    url("../assets/catering.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.cateringHeroContent {
+  max-width: 720px;
+  color: white;
+}
+
+.cateringEyebrow,
+.cateringSectionLabel {
+  margin-bottom: 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.cateringEyebrow {
+  color: #f0c36a;
+}
+
+.cateringHero h1 {
+  margin: 0 0 24px;
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 0.95;
+}
+
+.cateringHero p {
+  max-width: 650px;
+  font-size: 1.15rem;
+  line-height: 1.8;
+}
+
+.cateringHeroButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 34px;
+}
+
+.cateringPrimaryButton,
+.cateringSecondaryButton,
+.cateringSubmitButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 14px 26px;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.cateringPrimaryButton,
+.cateringSubmitButton {
+  background: #a51d20;
+  color: white;
+}
+
+.cateringSecondaryButton {
+  border-color: white;
+  color: white;
+  background: transparent;
+}
+
+.cateringPrimaryButton:hover,
+.cateringSecondaryButton:hover,
+.cateringSubmitButton:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.cateringIntro {
+  padding: 90px 8% 50px;
+  text-align: center;
+}
+
+.cateringIntro > div {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.cateringSectionLabel {
+  color: #a51d20;
+}
+
+.cateringIntro h2,
+.cateringSteps h2,
+.cateringFormIntro h2 {
+  margin: 0 0 20px;
+  font-size: clamp(2.2rem, 4vw, 4rem);
+  line-height: 1.1;
+}
+
+.cateringIntro p,
+.cateringFormIntro > p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #595959;
+}
+
+.cateringOptions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding: 30px 8% 100px;
+}
+
+.cateringCard {
+  min-height: 270px;
+  padding: 36px;
+  background: white;
+  border: 1px solid #e7dfd2;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+}
+
+.cateringCardNumber {
+  display: block;
+  margin-bottom: 28px;
+  color: #a51d20;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.cateringCard h3 {
+  margin: 0 0 16px;
+  font-size: 1.6rem;
+}
+
+.cateringCard p {
+  margin: 0;
+  color: #666;
+  line-height: 1.7;
+}
+
+.cateringSteps {
+  padding: 90px 8%;
+  background: #1d1d1d;
+  color: white;
+  text-align: center;
+}
+
+.cateringStepsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  max-width: 1100px;
+  margin: 55px auto 0;
+}
+
+.cateringStepsGrid strong {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 20px;
+  border: 1px solid #f0c36a;
+  border-radius: 50%;
+  color: #f0c36a;
+  font-size: 1.25rem;
+}
+
+.cateringStepsGrid h3 {
+  font-size: 1.35rem;
+}
+
+.cateringStepsGrid p {
+  color: #c8c8c8;
+  line-height: 1.7;
+}
+
+.cateringFormSection {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 70px;
+  padding: 100px 8%;
+}
+
+.cateringContactInfo {
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1px solid #d9d1c6;
+}
+
+.cateringContactInfo a {
+  color: #a51d20;
+}
+
+.cateringForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 38px;
+  background: white;
+  border: 1px solid #e7dfd2;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.07);
+}
+
+.cateringFormRow {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.cateringForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #333;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.cateringForm input,
+.cateringForm select,
+.cateringForm textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cfc8bc;
+  border-radius: 3px;
+  background: white;
+  color: #222;
+  font: inherit;
+}
+
+.cateringForm textarea {
+  resize: vertical;
+}
+
+.cateringForm input:focus,
+.cateringForm select:focus,
+.cateringForm textarea:focus {
+  outline: 2px solid rgba(165, 29, 32, 0.2);
+  border-color: #a51d20;
+}
+
+.cateringSubmitButton {
+  width: 100%;
+  border: none;
+  font-size: 1rem;
+}
+
+.cateringFormNote {
+  margin: 0;
+  color: #777;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media screen and (max-width: 900px) {
+  .cateringOptions,
+  .cateringStepsGrid,
+  .cateringFormSection {
+    grid-template-columns: 1fr;
+  }
+
+  .cateringFormSection {
+    gap: 45px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .cateringHero {
+    min-height: 540px;
+    padding: 70px 6%;
+  }
+
+  .cateringHeroButtons {
+    flex-direction: column;
+  }
+
+  .cateringPrimaryButton,
+  .cateringSecondaryButton {
+    width: 100%;
+  }
+
+  .cateringIntro,
+  .cateringOptions,
+  .cateringSteps,
+  .cateringFormSection {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .cateringFormRow {
+    grid-template-columns: 1fr;
+  }
+
+  .cateringForm {
+    padding: 24px 18px;
+  }
+}
+.formHoneypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
